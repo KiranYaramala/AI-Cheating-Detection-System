@@ -232,3 +232,47 @@ The project demonstrates the practical application of computer science technolog
 ## Acknowledgements
 
 This project was developed for educational and learning purposes using Python and open-source computer vision libraries.
+
+
+## Application Screenshots
+
+### Main Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Real-Time AI Monitoring
+![Live Monitoring](screenshots/live_monitoring.png)
+
+### Mobile Phone Detection
+![Phone Detection](screenshots/phone_detection.png)
+
+### Examination History
+![Exam History](screenshots/exam_history.png)
+
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Live Webcam] --> B[OpenCV Frame Processing]
+    B --> C[MediaPipe Face Mesh]
+    B --> D[YOLOv8 Phone Detection]
+
+    C --> E[Head Movement Detection]
+    C --> F[Eye Movement Detection]
+    C --> G[Missing and Multiple Face Detection]
+
+    E --> H[Warning Engine]
+    F --> H
+    G --> H
+    D --> H
+
+    H --> I[One Second Warning Threshold]
+    I --> J[Audio Alarm]
+    I --> K[CustomTkinter Dashboard]
+    I --> L[SQLite Database]
+    I --> M[CSV Warning Logs]
+
+    L --> N[ReportLab PDF Generation]
+    N --> O[Examination Report]
+    O --> P[Human Review]
+```
