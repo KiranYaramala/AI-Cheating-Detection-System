@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+.vscode/
+*.pyc
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+reports/
+*.csv
+*.pdf
+*.pt
+*.onnx
+.env
+*_backup.py
+gui_before_image_fix.py
