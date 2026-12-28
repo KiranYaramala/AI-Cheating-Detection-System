@@ -276,3 +276,12 @@ flowchart TD
     N --> O[Examination Report]
     O --> P[Human Review]
 ```
+## Project Demonstration
+
+Watch the live demonstration of the AI Cheating Detection
+System, including real-time monitoring, automated warnings,
+mobile phone detection and report generation.
+
+[![Watch Project Demo](https://img.youtube.com/vi/Z7uC5qZgJxk/0.jpg)](https://youtu.be/Z7uC5qZgJxk)
+
+[Watch Full Demonstration on YouTube](https://youtu.be/Z7uC5qZgJxk)
